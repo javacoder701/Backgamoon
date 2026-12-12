@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Backgammon</string>
+    <string name="brand_subtitle">ROYAL TABLETOP EDITION</string>
+    <string name="mode_short_title">Short Backgammon</string>
+    <string name="mode_short_desc">International standard rules with hitting, bar entry, and optional doubling cube.</string>
+    <string name="mode_long_title">Long Backgammon (Nərd)</string>
+    <string name="mode_long_desc">Traditional counter-clockwise rules: head-movement limit, no hitting, and prime locks.</string>
+    <string name="play_ai">Play vs AI</string>
+    <string name="play_local">Pass &amp; Play</string>
+    <string name="play_bluetooth">Bluetooth Match</string>
+    <string name="customization">Atelier &amp; Skins</string>
+    <string name="music_player">Music Lounge</string>
+    <string name="statistics">Player Stats</string>
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+    <string name="roll_dice">Roll Dice</string>
+    <string name="flick_to_throw">Hold &amp; flick dice to throw</string>
+    <string name="undo_move">Undo</string>
+    <string name="confirm_turn">End Turn</string>
+    <string name="double_cube">Double</string>
+    <string name="accept_double">Take</string>
+    <string name="decline_double">Drop</string>
+    <string name="bear_off">Bear Off</string>
+    <string name="no_legal_moves">No legal moves available</string>
+    <string name="import_music">Import Audio Tracks</string>
+    <string name="empty_playlist_hint">Import MP3, WAV, AAC, or FLAC tracks from your device to create your private tabletop soundtrack.</string>
+</resources>

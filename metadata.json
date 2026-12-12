@@ -1,0 +1,6 @@
+{
+  "name": "Backgammon",
+  "description": "A luxury digital Backgammon and Long Nard tabletop experience with 3D physics dice, material-reactive audio, built-in music player, deep customization, strategic AI, local pass-and-play, and Bluetooth multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
